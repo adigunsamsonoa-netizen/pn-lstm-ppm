@@ -1,0 +1,26 @@
+{
+ "helpdesk": {
+  "test_prefixes": 4143,
+  "prefix_seen_in_train": 0.9886555636012552,
+  "majority_flip_share_of_seen": 0.0615234375,
+  "test_cases_with_unseen_variant": 0.014195583596214511
+ },
+ "bpi_12_w": {
+  "test_prefixes": 23250,
+  "prefix_seen_in_train": 0.886021505376344,
+  "majority_flip_share_of_seen": 0.08533980582524271,
+  "test_cases_with_unseen_variant": 0.20217391304347826
+ },
+ "bpi_12_w_no_repeat": {
+  "test_prefixes": 9953,
+  "prefix_seen_in_train": 0.9987943333668241,
+  "majority_flip_share_of_seen": 0.01700030178050498,
+  "test_cases_with_unseen_variant": 0.002173913043478261
+ },
+ "env_permit": {
+  "test_prefixes": 14423,
+  "prefix_seen_in_train": 0.14601677875615338,
+  "majority_flip_share_of_seen": 0.18518518518518517,
+  "test_cases_with_unseen_variant": 1.0
+ }
+}

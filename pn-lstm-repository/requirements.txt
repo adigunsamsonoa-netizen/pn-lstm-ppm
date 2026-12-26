@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+scikit-learn
+torch>=2.0
+pm4py>=2.7,<3

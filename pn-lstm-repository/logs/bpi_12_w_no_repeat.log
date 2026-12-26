@@ -1,0 +1,14 @@
+baseline trained 202 s
+replaying log with TBR, completed traces ::   0%|          | 0/55 [00:00<?, ?it/s]replaying log with TBR, completed traces :: 100%|██████████| 55/55 [00:00<00:00, 2227.78it/s]
+replaying log with TBR, completed traces ::   0%|          | 0/46 [00:00<?, ?it/s]replaying log with TBR, completed traces :: 100%|██████████| 46/46 [00:00<00:00, 1769.02it/s]
+noise 0.0 {'places': 24, 'transitions': 34, 'silent': 28, 'sound': True, 'fitness_test': 1.0, 'precision_test': 0.6348337184768411, 'mask_recall_test': 1.0, 'mask_size_test': 5.0, 'mask_recall_val': 1.0, 'deviating_prefix_test': 0.0, 'unseen_marking_test': 0.0} 156 s
+replaying log with TBR, completed traces ::   0%|          | 0/55 [00:00<?, ?it/s]replaying log with TBR, completed traces :: 100%|██████████| 55/55 [00:00<00:00, 2098.56it/s]
+replaying log with TBR, completed traces ::   0%|          | 0/46 [00:00<?, ?it/s]replaying log with TBR, completed traces :: 100%|██████████| 46/46 [00:00<00:00, 3329.67it/s]
+noise 0.1 {'places': 21, 'transitions': 32, 'silent': 26, 'sound': True, 'fitness_test': 0.9995518279019143, 'precision_test': 0.7775750202757502, 'mask_recall_test': 0.9957801667838843, 'mask_size_test': 3.500351667404175, 'mask_recall_val': 0.9931102362204725, 'deviating_prefix_test': 0.007133527579624234, 'unseen_marking_test': 0.0007033055360192907} 193 s
+replaying log with TBR, completed traces ::   0%|          | 0/55 [00:00<?, ?it/s]replaying log with TBR, completed traces :: 100%|██████████| 55/55 [00:00<00:00, 2077.47it/s]
+replaying log with TBR, completed traces ::   0%|          | 0/46 [00:00<?, ?it/s]replaying log with TBR, completed traces :: 100%|██████████| 46/46 [00:00<00:00, 3302.49it/s]
+noise 0.2 {'places': 21, 'transitions': 32, 'silent': 26, 'sound': True, 'fitness_test': 0.9995518279019143, 'precision_test': 0.7775750202757502, 'mask_recall_test': 0.9957801667838843, 'mask_size_test': 3.500351667404175, 'mask_recall_val': 0.9931102362204725, 'deviating_prefix_test': 0.007133527579624234, 'unseen_marking_test': 0.0007033055360192907} 191 s
+replaying log with TBR, completed traces ::   0%|          | 0/55 [00:00<?, ?it/s]replaying log with TBR, completed traces :: 100%|██████████| 55/55 [00:00<00:00, 1827.80it/s]
+replaying log with TBR, completed traces ::   0%|          | 0/46 [00:00<?, ?it/s]replaying log with TBR, completed traces :: 100%|██████████| 46/46 [00:00<00:00, 3866.88it/s]
+noise 0.4 {'places': 20, 'transitions': 29, 'silent': 23, 'sound': True, 'fitness_test': 0.9605273262511199, 'precision_test': 0.9984379067951055, 'mask_recall_test': 0.8437656987842862, 'mask_size_test': 2.525871515274048, 'mask_recall_val': 0.8422736220472441, 'deviating_prefix_test': 0.007133527579624234, 'unseen_marking_test': 0.0007033055360192907} 185 s
+done bpi_12_w_no_repeat 928 s

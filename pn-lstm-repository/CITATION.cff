@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "PN-LSTM: Petri-net-constrained LSTM for predictive process monitoring"
+authors:
+  - family-names: Adigun
+    given-names: Samson O.
+    orcid: "https://orcid.org/0000-0001-8164-9810"
+    affiliation: "Department of Software Engineering, Federal University of Agriculture and Technology, Okeho, Nigeria"
+license: MIT
